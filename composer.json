@@ -114,5 +114,9 @@
     },
     "require-dev": {
         "drupal/coder": "^9.0"
+    },
+    "scripts": {
+      "post-install-cmd": ["rm -f core/install.php"],
+      "post-update-cmd": ["rm -f core/install.php"]
     }
 }
