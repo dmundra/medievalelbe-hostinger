@@ -17,6 +17,7 @@
     "require": {
         "composer/installers": "^2.0",
         "drupal/asset_injector": "^2.19",
+        "drupal/claro": "^3.0",
         "drupal/color_field": "^3.0",
         "drupal/core-composer-scaffold": "^11.1",
         "drupal/core-project-message": "^11.1",
@@ -32,8 +33,11 @@
         "drupal/menu_breadcrumb": "^2.0@alpha",
         "drupal/pathauto": "^1.11",
         "drupal/real_aes": "^2.6",
+        "drupal/shortcut": "^2.0",
+        "drupal/text_with_summary": "^1.0",
         "drupal/tfa": "^1.12",
         "drupal/token": "^1.12",
+        "drupal/toolbar": "^2.0",
         "drupal/views_tree": "^3.0",
         "drush/drush": "^13.6"
     },
