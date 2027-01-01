@@ -39,7 +39,7 @@
         "drupal/token": "^1.12",
         "drupal/toolbar": "^2.0",
         "drupal/views_tree": "^3.0",
-        "drush/drush": "^13.6"
+        "drush/drush": "^15.0"
     },
     "conflict": {
         "drupal/drupal": "*"
