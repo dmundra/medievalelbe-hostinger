@@ -22,7 +22,7 @@
         "drupal/core-composer-scaffold": "^11.1",
         "drupal/core-project-message": "^11.1",
         "drupal/core-recommended": "^11.1",
-        "drupal/core-vendor-hardening": "^11.2",
+        "drupal/core-vendor-hardening": "^12.0",
         "drupal/diff": "^2.0",
         "drupal/entityqueue": "^1.7",
         "drupal/field_group": "^4.0",
