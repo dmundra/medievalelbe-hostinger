@@ -20,7 +20,7 @@
         "drupal/claro": "^3.0",
         "drupal/color_field": "^3.0",
         "drupal/core-composer-scaffold": "^11.1",
-        "drupal/core-project-message": "^11.1",
+        "drupal/core-project-message": "^12.0",
         "drupal/core-recommended": "^11.1",
         "drupal/core-vendor-hardening": "^11.2",
         "drupal/diff": "^2.0",
