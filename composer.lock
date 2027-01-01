@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c8773af35002aaa95b1deb9e514286c1",
+    "content-hash": "067e49612d7fca679138031db9eb268e",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1311,16 +1311,16 @@
         },
         {
             "name": "drupal/core-vendor-hardening",
-            "version": "11.5.1",
+            "version": "12.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core-vendor-hardening.git",
-                "reference": "42e417a7673b9313bb3eeb1546341993b61e918d"
+                "reference": "bde7e2d974d8ce298d943a8b1727b372a60bf60e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/drupal/core-vendor-hardening/zipball/42e417a7673b9313bb3eeb1546341993b61e918d",
-                "reference": "42e417a7673b9313bb3eeb1546341993b61e918d",
+                "url": "https://api.github.com/repos/drupal/core-vendor-hardening/zipball/bde7e2d974d8ce298d943a8b1727b372a60bf60e",
+                "reference": "bde7e2d974d8ce298d943a8b1727b372a60bf60e",
                 "shasum": ""
             },
             "require": {
@@ -1331,7 +1331,7 @@
             "extra": {
                 "class": "Drupal\\Composer\\Plugin\\VendorHardening\\VendorHardeningPlugin",
                 "branch-alias": {
-                    "dev-main": "11.x-dev"
+                    "dev-main": "12.x-dev"
                 }
             },
             "autoload": {
@@ -1349,9 +1349,9 @@
                 "drupal"
             ],
             "support": {
-                "source": "https://github.com/drupal/core-vendor-hardening/tree/11.5.1"
+                "source": "https://github.com/drupal/core-vendor-hardening/tree/12.0.1"
             },
-            "time": "2026-09-01T11:38:51+00:00"
+            "time": "2026-11-04T13:07:14+00:00"
         },
         {
             "name": "drupal/ctools",
